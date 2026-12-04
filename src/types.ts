@@ -1,0 +1,9 @@
+export type Severity='critical'|'high'|'medium'|'low';
+export type Status='open'|'investigating'|'resolved'|'dismissed';
+export type Origin='manual'|'imported';
+export interface Alert{id:string;title:string;description:string;severity:Severity;category:string;status:Status;origin:Origin;createdAt:string}
+export interface Log{id:string;time:string;source:string;message:string;origin:Origin}
+export interface Conn{id:string;src:string;dst:string;port:string;protocol:string;origin:Origin}
+export interface User{id:string;name:string;email:string;salt:string;hash:string;role:'user'|'admin'}
+export interface Session{id:string;name:string;email:string;role:'user'|'admin'}
+export interface Settings{compact:boolean;ipUrl:string;ipKey:string;ipHeader:string}
